@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "ARC OS • New Tab for Edge",
+  "version": "2.1.0",
+  "description": "A local dashboard with customizable shortcuts and Brave Search.",
+  "icons": {
+    "128": "icon.png"
+  },
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+  }
+}

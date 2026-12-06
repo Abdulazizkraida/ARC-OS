@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "ARC OS • Adaptive Dark",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Adjust light pages locally while keeping media and native dark pages intact.",
   "icons": {
     "128": "icon.png"

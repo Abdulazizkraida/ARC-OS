@@ -1,6 +1,6 @@
 # ARC OS
 
-A local-first DTRF start screen for phones, tablets and desktops. The hosted dashboard and the Brave extensions are independent. No app backend, account, analytics, remote fonts, third-party scripts or keys.
+A local-first DTRF start screen for phones, tablets and desktops. The hosted dashboard and the Brave and Edge extensions are independent. No app backend, account, analytics, remote fonts, third-party scripts or keys.
 
 Host the dashboard on your own HTTPS domain. Only the application files are public. Each browser profile stores its own data. Anyone with access to your unlocked browser profile can see your shortcuts. Keep secrets out of URLs.
 
@@ -8,6 +8,7 @@ Host the dashboard on your own HTTPS domain. Only the application files are publ
 
 - **iPhone / iPad** — open the HTTPS site in Safari, choose Share → Add to Home Screen, enable Open as Web App if offered, then Add. Launch from the icon online and wait for “Offline ready”. iOS controls the status bar and home indicator. Storage can differ between Safari and the installed app.
 - **Brave desktop** — keep the extracted folders in a permanent location. Open `brave://extensions`, enable Developer mode, click Load unpacked, then choose `brave/new-tab`. Confirm the new-tab change if prompted. Disable competing new-tab extensions. Repeat separately for `brave/dark` and optionally `brave/theme`. For ZIP downloads, extract each first and point Brave at the directory containing its manifest.json. Brave controls the browser frame, and some versions ignore theme colors. Revert from Appearance → Reset to default. No desktop extension is required on iOS.
+- **Microsoft Edge** — open `edge://extensions`, enable Developer mode and load the extracted edge/new-tab directory with Load unpacked. Keep the extension enabled if prompted. Load edge/dark and edge/theme separately if desired.
 - **Move your setup** — Settings → Export setup, transfer the JSON privately (for example with AirDrop or Files), then Settings → Import setup on each destination. Import replaces that dashboard's preferences after validation and confirmation. No cloud sync. The separate Adaptive Dark preferences stay in the extension.
 
 ## Controls
@@ -36,7 +37,7 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory docs
 
 Open http://localhost:8080 for local development. A file preview cannot install a service worker. Edit docs, not generated new-tab copies. Edit tools/sw-source.js for the worker. Build regenerates the scoped cache version and synchronizes the dashboard into the extension. Commit generated files. Updates wait until old tabs and installed windows close. The shell works offline after a successful first load. Searches and external shortcuts still need internet. System storage eviction can remove caches.
 
-For browser tests install Playwright in a disposable checkout (`npm install --no-save playwright@1.56.1` then `npx playwright install chromium`). Run `node tests/smoke.cjs` or set ARC_BROWSER to the Brave executable. ARC_SHOTS optionally selects a screenshot directory. The suite starts a loopback-only fixture, uses disposable profiles, intercepts external searches, and checks offline reload, viewport overflow, shortcut safety, transfer and extension behavior. CI also checks generated files and shell syntax. Test actual iOS installation, audio and theme appearance manually on target devices.
+For browser tests install Playwright in a disposable checkout (`npm install --no-save playwright@1.56.1` then `npx playwright install chromium`). Run `node tests/smoke.cjs` or set ARC_BROWSER to the Brave executable. Set ARC_EDITION=edge and ARC_BROWSER to the Edge executable to test Edge. ARC_SHOTS optionally selects a screenshot directory. The suite starts a loopback-only fixture, uses disposable profiles, intercepts external searches, and checks offline reload, viewport overflow, shortcut safety, transfer and extension behavior. CI also checks generated files and shell syntax. Test actual iOS installation, audio and theme appearance manually on target devices.
 
 ## Lightsail deployment
 

@@ -51,3 +51,18 @@ test('shell and permission boundaries', () => {
     for (const file of fs.readdirSync(dir))
       if (file.endsWith('.js')) new vm.Script(read(dir + '/' + file));
 });
+
+test('Edge and Brave share code, theme colors, navigation and permission boundaries', () => {
+  for (const part of ['new-tab', 'dark', 'theme']) {
+    const src = 'brave/' + part + '/',
+      dst = 'edge/' + part + '/';
+    const base = JSON.parse(read(src + 'manifest.json'));
+    assert.deepEqual(JSON.parse(read(dst + 'manifest.json')), {
+      ...base,
+      name: base.name + ' for Edge',
+    });
+    for (const file of fs.readdirSync(src).filter((f) => /\.(js|css|html|png|svg)$/.test(f))) {
+      assert.deepEqual(fs.readFileSync(src + file), fs.readFileSync(dst + file), file);
+    }
+  }
+});

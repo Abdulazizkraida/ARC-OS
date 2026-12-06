@@ -9,6 +9,7 @@
 </p>
 
 <p align="center" dir="rtl">
+  <strong><a href="https://github.com/Abdulazizkraida/ARC-OS/releases/latest/download/ARC-OS-Edge-New-Tab.zip">حمّل إضافة Edge</a></strong>　·　
   <strong><a href="https://github.com/Abdulazizkraida/ARC-OS/releases/latest/download/ARC-OS-Brave-New-Tab.zip">حمّل إضافة Brave</a></strong>
 </p>
 
@@ -21,7 +22,7 @@
 
 ### وشلون أركّبه؟
 
-**على الكمبيوتر** — فكّ الضغط، وافتح <code dir="ltr">brave://extensions</code>. فعّل <bdi>Developer mode</bdi>، واضغط <bdi>Load unpacked</bdi> واختر المجلد اللي فكّيته. افتح تبويب جديد واختر <bdi>Keep it</bdi> إذا سألك.
+**على الكمبيوتر** — فكّ الضغط، وافتح <code dir="ltr">brave://extensions</code> أو <code dir="ltr">edge://extensions</code> حسب متصفحك. فعّل <bdi>Developer mode</bdi>، واضغط <bdi>Load unpacked</bdi> واختر المجلد اللي فكّيته. افتح تبويب جديد واختر <bdi>Keep it</bdi> إذا سألك.
 
 **على الآيفون والآيباد** — بعد ما تستضيفها، افتح رابطك من سفاري، واضغط مشاركة ثم «إضافة إلى الشاشة الرئيسية».
 

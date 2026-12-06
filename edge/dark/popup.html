@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>ARC OS | Adaptive Dark</title>
+    <link rel="stylesheet" href="popup.css" />
+    <script defer src="popup.js"></script>
+  </head>
+  <body>
+    <h1>ARC OS <span>/ Adaptive Dark</span></h1>
+    <label>Enable engine<input id="enabled" type="checkbox" /></label>
+    <label>Exclude current site<input id="excluded" type="checkbox" /></label>
+    <p id="domain"></p>
+    <main></main>
+    <details>
+      <summary>Excluded sites</summary>
+      <div id="list"></div>
+    </details>
+    <button id="reset">Reset settings and exclusions</button>
+    <p role="status" id="status"></p>
+  </body>
+</html>

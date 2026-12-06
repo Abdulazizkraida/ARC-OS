@@ -11,3 +11,4 @@ test-results/
 *.log
 ARC-OS-setup*.json
 brave/theme/Cached Theme.pak
+edge/theme/Cached Theme.pak

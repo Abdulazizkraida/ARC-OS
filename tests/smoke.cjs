@@ -157,7 +157,7 @@ async function run() {
   } finally {
     await browser.close();
   }
-  const edition = 'brave';
+  const edition = process.env.ARC_EDITION === 'edge' ? 'edge' : 'brave';
   const dirs = ['dark', 'new-tab'].map((f) => path.resolve(edition, f)).join(',');
   const ctx = await chromium.launchPersistentContext('', {
     ...browserOptions,
@@ -233,7 +233,7 @@ async function run() {
     assert.equal(await home.title(), 'ARC OS');
     assert.equal(
       await home.evaluate(() => chrome.runtime.getManifest().name),
-      'ARC OS • New Tab',
+      'ARC OS • New Tab' + (edition === 'edge' ? ' for Edge' : ''),
     );
     console.log(
       edition,
