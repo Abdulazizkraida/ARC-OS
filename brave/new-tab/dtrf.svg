@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="630" height="780" viewBox="0 0 63 78" role="img" aria-labelledby="title desc">
+<title id="title">DTRF editable logo</title>
+<desc id="desc">Reconstructed from the supplied low-resolution reference. Two independently editable vector paths. RGB lime 149 200 68. Version 1.0, 2026-10-19.</desc>
+
+<g inkscape:groupmode="layer" inkscape:label="Logo" id="logo" fill="#FFFFFF">
+<path id="outer-mark" d="M 17.8 24.3 L 47 11.4 C 51.3 9.5 55.4 11.2 55.4 15.5 L 55.4 46.8 C 55.4 51.4 53.5 53.7 49.4 55.6 L 17.8 69.7 L 17.8 59.4 L 45.2 46.9 L 45.2 22.5 L 28.4 30 Z"/>
+<path id="inner-mark" d="M 10.6 46.4 L 34.8 35.3 L 34.8 30.7 L 41.8 27.5 L 41.8 45 L 34.8 48.2 L 34.8 41.3 L 24 46.3 L 24 52.5 L 17.8 55.7 L 17.8 49 L 10.6 52.3 Z"/>
+</g></svg>

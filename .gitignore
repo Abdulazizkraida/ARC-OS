@@ -1,0 +1,12 @@
+.env
+.env.*
+*.pem
+*.key
+*.ppk
+*.p12
+*.pfx
+.DS_Store
+node_modules/
+test-results/
+*.log
+ARC-OS-setup*.json

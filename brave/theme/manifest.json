@@ -1,0 +1,75 @@
+{
+  "manifest_version": 3,
+  "name": "ARC OS • Midnight",
+  "version": "2.0.0",
+  "theme": {
+    "colors": {
+      "frame": [
+        3,
+        8,
+        17
+      ],
+      "frame_inactive": [
+        8,
+        16,
+        26
+      ],
+      "toolbar": [
+        13,
+        28,
+        46
+      ],
+      "tab_text": [
+        226,
+        247,
+        255
+      ],
+      "tab_background_text": [
+        138,
+        186,
+        215
+      ],
+      "bookmark_text": [
+        193,
+        231,
+        255
+      ],
+      "ntp_background": [
+        3,
+        8,
+        17
+      ],
+      "ntp_text": [
+        230,
+        247,
+        255
+      ],
+      "ntp_link": [
+        72,
+        203,
+        255
+      ],
+      "button_background": [
+        0,
+        166,
+        236,
+        0.12
+      ],
+      "omnibox_background": [
+        4,
+        14,
+        26
+      ],
+      "omnibox_text": [
+        233,
+        248,
+        255
+      ],
+      "toolbar_button_icon": [
+        105,
+        213,
+        255
+      ]
+    }
+  }
+}

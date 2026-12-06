@@ -1,0 +1,52 @@
+body {
+  width: 290px;
+  padding: 16px;
+  background: #06101e;
+  color: #eff9ff;
+  font: 14px system-ui;
+  accent-color: #44ceff;
+}
+h1 {
+  font-size: 19px;
+}
+span,
+output,
+p {
+  color: #77dcff;
+}
+label,
+div div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+}
+input[type='range'] {
+  width: 100%;
+}
+input[type='checkbox'] {
+  width: 18px;
+  height: 18px;
+}
+details,
+button {
+  margin-top: 17px;
+}
+button {
+  background: #102339;
+  color: #d3ebff;
+  border: 1px solid #306385;
+  padding: 9px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+div button {
+  margin: 0;
+}
+p,
+div {
+  overflow-wrap: anywhere;
+}
+summary {
+  cursor: pointer;
+}
