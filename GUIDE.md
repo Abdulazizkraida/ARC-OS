@@ -44,31 +44,31 @@ Use a dedicated hostname. Point its A record directly to the public static IPv4 
 
 ### Existing Caddy host
 
-The Caddy mode expects systemd, /etc/caddy/Caddyfile, curl, coreutils and flock. It adds a dedicated import after checking the existing config, keeps a private Caddyfile backup under /var/backups, validates before reload and reinstates the previous config on a failed reload or TLS check. Caddy handles certificate management. Do not run Nginx or Certbot alongside it for this hostname.
+Replace `arc.example.com` in every example with your own hostname. The Caddy mode expects systemd, /etc/caddy/Caddyfile, curl, coreutils and flock. It adds a dedicated import after checking the existing config, keeps a private Caddyfile backup under /var/backups, validates before reload and reinstates the previous config on a failed reload or TLS check. Caddy handles certificate management. Do not run Nginx or Certbot alongside it for this hostname.
 
 ```sh
-bash install.sh check-caddy dashboard.example.com
-sudo bash install.sh caddy dashboard.example.com
+bash install.sh check-caddy arc.example.com
+sudo bash install.sh caddy arc.example.com
 ```
 
 ### Fresh Ubuntu / Debian VPS with Nginx
 
 ```sh
-bash install.sh check dashboard.example.com
+bash install.sh check arc.example.com
 sudo bash install.sh
 sudo certbot renew --dry-run
 ```
 
-The interactive installer validates the hostname, checks listeners and known conflicts, installs packages, creates its own sites-enabled entry, provisions a Let's Encrypt certificate, tests HTTPS and enables certbot.timer with an Nginx reload hook. For unattended first setup after reviewing and accepting the subscriber terms, run `sudo bash install.sh install dashboard.example.com admin@example.com --agree-tos`. Use a standard Debian layout with systemd, iproute2 and util-linux. Check existing wildcard, custom proxy and certificate rules manually. On a failed initial install inspect retained files, certificates and logs before retrying. No existing site is silently replaced.
+The interactive installer validates the hostname, checks listeners and known conflicts, installs packages, creates its own sites-enabled entry, provisions a Let's Encrypt certificate, tests HTTPS and enables certbot.timer with an Nginx reload hook. For unattended first setup after reviewing and accepting the subscriber terms, run `sudo bash install.sh install arc.example.com admin@example.com --agree-tos`. Use a standard Debian layout with systemd, iproute2 and util-linux. Check existing wildcard, custom proxy and certificate rules manually. On a failed initial install inspect retained files, certificates and logs before retrying. No existing site is silently replaced.
 
 ### Lifecycle for either server
 
 From the reviewed checkout on the VPS, after building or pulling the committed assets, choose one operation.
 
 ```sh
-sudo bash update.sh dashboard.example.com
-sudo bash rollback.sh dashboard.example.com
-sudo bash uninstall.sh dashboard.example.com
+sudo bash update.sh arc.example.com
+sudo bash rollback.sh arc.example.com
+sudo bash uninstall.sh arc.example.com
 ```
 
 Update copies only the static allowlist into a timestamped release under /var/www/arc-os-HOST/releases, atomically switches current and checks the served HTML over verified local TLS. Rollback swaps to the previous release. A failed probe restores the live target. Older releases are kept, so monitor disk space. If server templates change, review them separately. A modified vhost is never silently overwritten. Uninstall requests the hostname again, disables only the managed site and archives files in /var/backups. It retains shared packages and certificate state. Review `certbot certificates` and retire an unused Nginx certificate separately to avoid future renewal attempts. Caddy manages its own storage. Removing the server does not remotely erase offline clients.
